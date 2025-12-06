@@ -106,7 +106,7 @@ export default function CartModal({ isOpen, onClose }: CartModalProps) {
                     </p>
                     <button
                       onClick={() => removeItem(item.id)}
-                      className="text-xs text-red-400 hover:text-red-300 transition-colors"
+                      className="text-xs text-gray-400 hover:text-gray-300 transition-colors"
                     >
                       Remove
                     </button>
@@ -154,7 +154,7 @@ export default function CartModal({ isOpen, onClose }: CartModalProps) {
                     clearCart();
                   }
                 }}
-                className="flex-1 py-2 bg-red-500/20 hover:bg-red-500/30 border border-red-500/40 text-red-200 font-semibold rounded-lg transition-all text-xs md:text-sm"
+                className="flex-1 py-2 bg-white/10 hover:bg-white/20 border border-white/20 text-gray-200 font-semibold rounded-lg transition-all text-xs md:text-sm"
               >
                 Clear
               </button>

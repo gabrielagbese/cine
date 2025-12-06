@@ -1037,7 +1037,7 @@ export function Experience({ orbitMode }: ExperienceProps) {
                         </mesh>
                         {/* Left column gold trim */}
                         <mesh position={[-16.5, 0, 0.5]}>
-                            <boxGeometry args={[0.3, 17, 0.5]} />
+                            <boxGeometry args={[0.05, 17, 0.1]} />
                             <meshStandardMaterial color="#C9A227" metalness={0.8} roughness={0.2} />
                         </mesh>
                         
@@ -1048,7 +1048,7 @@ export function Experience({ orbitMode }: ExperienceProps) {
                         </mesh>
                         {/* Right column gold trim */}
                         <mesh position={[16.5, 0, 0.5]}>
-                            <boxGeometry args={[0.3, 17, 0.5]} />
+                            <boxGeometry args={[0.05, 17, 0.1]} />
                             <meshStandardMaterial color="#C9A227" metalness={0.8} roughness={0.2} />
                         </mesh>
                         
@@ -1059,24 +1059,12 @@ export function Experience({ orbitMode }: ExperienceProps) {
                         </mesh>
                         {/* Top header gold trim */}
                         <mesh position={[0, 8.5, 0.5]}>
-                            <boxGeometry args={[34, 0.3, 0.5]} />
+                            <boxGeometry args={[34, 0.05, 0.1]} />
                             <meshStandardMaterial color="#C9A227" metalness={0.8} roughness={0.2} />
                         </mesh>
                     </group>
                     
-                    {/* Decorative corner pieces */}
-                    <group name="CornerDecor">
-                        {/* Top left corner deco */}
-                        <mesh position={[-16, 8, 0.8]}>
-                            <boxGeometry args={[2, 2, 0.3]} />
-                            <meshStandardMaterial color="#C9A227" metalness={0.8} roughness={0.2} />
-                        </mesh>
-                        {/* Top right corner deco */}
-                        <mesh position={[16, 8, 0.8]}>
-                            <boxGeometry args={[2, 2, 0.3]} />
-                            <meshStandardMaterial color="#C9A227" metalness={0.8} roughness={0.2} />
-                        </mesh>
-                    </group>
+
                     
                     {/* Stage/screen floor trim */}
                     <mesh position={[0, -8.5, 1]}>
@@ -1088,13 +1076,13 @@ export function Experience({ orbitMode }: ExperienceProps) {
                 {/* === DECORATIVE CURTAINS GROUP === */}
                 <group name="CurtainsGroup" position={[0, 7.5, -47]}>
                     {/* Left curtain swag */}
-                    <mesh position={[-20, 5, 0]}>
-                        <boxGeometry args={[3, 12, 0.5]} />
+                    <mesh position={[-20, -1, 0]}>
+                        <boxGeometry args={[3, 24, 0.5]} />
                         <meshStandardMaterial color="#8B0000" roughness={0.9} />
                     </mesh>
                     {/* Right curtain swag */}
-                    <mesh position={[20, 5, 0]}>
-                        <boxGeometry args={[3, 12, 0.5]} />
+                    <mesh position={[20, -1, 0]}>
+                        <boxGeometry args={[3, 24, 0.5]} />
                         <meshStandardMaterial color="#8B0000" roughness={0.9} />
                     </mesh>
                     {/* Curtain valance */}
@@ -1104,7 +1092,7 @@ export function Experience({ orbitMode }: ExperienceProps) {
                     </mesh>
                     {/* Valance gold fringe */}
                     <mesh position={[0, 10.8, 0.3]}>
-                        <boxGeometry args={[44, 0.5, 0.3]} />
+                        <boxGeometry args={[44, 0.05, 0.1]} />
                         <meshStandardMaterial color="#C9A227" metalness={0.7} roughness={0.3} />
                     </mesh>
                 </group>
